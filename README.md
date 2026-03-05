@@ -1,4 +1,4 @@
-# -HUAWEI2018-2026-
+# -HUAWEI2018-2026-Record of wrongdoings
 这个仓库专为搜集华为在2018年后制造的谣言和攻击其他公司的证据。
 参考：「链接」https://www.zhihu.com/question/1911134409152766901/answer/1917862059833532419
 
